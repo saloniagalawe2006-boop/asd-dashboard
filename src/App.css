@@ -1,0 +1,450 @@
+.home {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.big-btn {
+  font-size: 2rem;
+  padding: 40px 50px;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  color: #2b3a42;
+}
+
+.blue {
+  background: #bfe3f5;
+}
+
+.green {
+  background: #c9ecd0;
+}
+
+.yellow {
+  background: #fbeab0;
+}
+
+.big-btn:hover {
+  transform: scale(1.03);
+}
+
+.big-btn:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.big-btn {
+  text-decoration: none;
+}
+
+.page {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  font-size: 1.5rem;
+  padding: 16px 28px;
+  background: #ffffff;
+  color: #2b3a42;
+  border-radius: 20px;
+  text-decoration: none;
+  border: 3px solid #bfe3f5;
+}
+
+.back-btn:hover {
+  background: #e3f2f9;
+}
+
+.back-btn:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.game {
+  margin-top: 30px;
+}
+
+.stars {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.picture {
+  font-size: 9rem;
+  margin: 20px 0;
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.option-btn {
+  font-size: 2rem;
+  padding: 24px 40px;
+  border: 3px solid #bfe3f5;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #2b3a42;
+  cursor: pointer;
+}
+
+.option-btn:hover {
+  background: #e3f2f9;
+}
+
+.option-btn:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.message {
+  font-size: 2rem;
+  min-height: 2.5rem;
+  margin: 24px 0;
+}
+
+.action-btn {
+  font-size: 1.8rem;
+  padding: 20px 40px;
+  border: none;
+  border-radius: 20px;
+  background: #c9ecd0;
+  color: #2b3a42;
+  cursor: pointer;
+}
+
+.action-btn:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.progress {
+  font-size: 1.5rem;
+  margin: 10px 0 0;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px auto;
+  max-width: 600px;
+}
+
+.task-list li {
+  margin-bottom: 16px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 20px 28px;
+  font-size: 1.8rem;
+  background: #ffffff;
+  color: #2b3a42;
+  border: 3px solid #bfe3f5;
+  border-radius: 24px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.task:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.task.done {
+  background: #c9ecd0;
+  border-color: #c9ecd0;
+}
+
+.task-emoji {
+  font-size: 3rem;
+}
+
+.task-label {
+  flex: 1;
+}
+
+.sound-btn {
+  font-size: 1.4rem;
+  padding: 14px 24px;
+  margin-top: 20px;
+  background: #ffffff;
+  color: #2b3a42;
+  border: 3px solid #bfe3f5;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.sound-btn:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.talk-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 12px;
+  background: #ffffff;
+  color: #2b3a42;
+  border: 3px solid #bfe3f5;
+  border-radius: 24px;
+  cursor: pointer;
+}
+
+.talk-card:hover {
+  background: #e3f2f9;
+}
+
+.talk-card:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.talk-card.selected {
+  background: #fbeab0;
+  border-color: #fbeab0;
+}
+
+.talk-emoji {
+  font-size: 4rem;
+}
+
+.talk-label {
+  font-size: 1.5rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 400px;
+  margin: 24px auto;
+}
+
+.auth-form input {
+  font-size: 1.3rem;
+  padding: 16px;
+  border: 3px solid #bfe3f5;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #2b3a42;
+}
+
+.auth-form input:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.error {
+  color: #8a3b3b;
+  font-size: 1.2rem;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  color: #2b6a8a;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.adult-link {
+  display: inline-block;
+  margin-top: 60px;
+  font-size: 1.1rem;
+  color: #2b6a8a;
+}
+
+.action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.note {
+  font-size: 1.2rem;
+  color: #5a6b73;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 150px;
+  padding: 20px;
+  background: #ffffff;
+  border: 3px solid #bfe3f5;
+  border-radius: 20px;
+}
+
+.stat-num {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.chart-box {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 16px;
+}
+
+.avatar-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.avatar {
+  font-size: 2rem;
+  padding: 8px 12px;
+  background: #ffffff;
+  border: 3px solid #bfe3f5;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.avatar.picked {
+  background: #fbeab0;
+  border-color: #fbeab0;
+}
+
+.kid-card {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border: 3px solid #bfe3f5;
+  border-radius: 24px;
+  font-size: 1.2rem;
+}
+
+.kid-card.active {
+  border-color: #7fc4e3;
+  background: #f2fafd;
+}
+
+.kid-card select {
+  font-size: 1.1rem;
+  padding: 6px;
+}
+
+.module-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin: 16px 0;
+}
+
+.kid-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  min-height: 110px;
+  max-width: 800px;
+  margin: 24px auto 16px;
+  padding: 16px;
+  background: #ffffff;
+  border: 3px solid #bfe3f5;
+  border-radius: 24px;
+}
+
+.strip-hint {
+  font-size: 1.3rem;
+  color: #5a6b73;
+}
+
+.strip-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 14px;
+  background: #fbeab0;
+  border-radius: 16px;
+  font-size: 1.2rem;
+}
+
+.strip-emoji {
+  font-size: 2.5rem;
+}
+
+.strip-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.strip-actions button {
+  margin-top: 0;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tab {
+  font-size: 1.2rem;
+  padding: 12px 20px;
+  background: #ffffff;
+  color: #2b3a42;
+  border: 3px solid #bfe3f5;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #bfe3f5;
+}
+
+.tab:focus {
+  outline: 4px solid #2b3a42;
+}
+
+.sound-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
